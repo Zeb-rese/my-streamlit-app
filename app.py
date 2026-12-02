@@ -4,7 +4,7 @@ from google import genai
 from google.genai import types
 import json
 
-API_KEY = "AQ.Ab8RN6LIfEhKynXG9BCHYignc5RjzxN1ctnM-kH2s-_6gWbz0g"
+API_KEY = "AQ.Ab8RN6LeyZx6_M087KN80dne1F6jhaJ5k4cLVa194tQKq_0TQw"
 client = genai.Client(api_key=API_KEY)
 
 MODEL = "gemini-3.5-flash-lite"
